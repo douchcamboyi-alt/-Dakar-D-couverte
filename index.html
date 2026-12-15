@@ -5,23 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dakar Découverte</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    body {
-      background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-        url("https://www.luxairtours.lu/sites/default/files/styles/paragraph_2_column/public/content/202111/DSS%20picture%2002_2.jpg?h=2d44e782&itok=-JjA78oS");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-    }
-  </style>
 </head>
-
 <body class="min-h-screen text-white">
+
+  <img src="https://www.luxairtours.lu/sites/default/files/styles/paragraph_2_column/public/content/202111/DSS%20picture%2002_2.jpg?h=2d44e782&itok=-JjA78oS" alt="" class="fixed inset-0 w-full h-full object-cover -z-10">
+  <div class="fixed inset-0 bg-black/40 -z-10"></div>
 
   <header class="bg-purple-900 p-4 flex justify-between items-center">
     <h1 class="text-2xl font-bold">Dakar Découverte</h1>
-
+    <div class="flex gap-4">
+      <a href="index.html" class="hover:text-yellow-300 focus:text-yellow-300">Accueil</a>
+      <a href="liste.html" class="hover:text-yellow-300 focus:text-yellow-300">Lieux</a>
+      <a href="proposer.html" class="hover:text-yellow-300 focus:text-yellow-300">Proposer un lieu</a>
+    </div>
   </header>
 
   <main class="p-6 max-w-5xl mx-auto">
@@ -32,29 +28,35 @@
 
       <a href="liste.html" class="bg-purple-600 px-6 py-3 rounded-full hover:bg-purple-800 focus:bg-purple-800">Voir les lieux</a>
       <a href="proposer.html" class="bg-yellow-400 text-black px-6 py-3 rounded-full hover:bg-yellow-300 focus:bg-yellow-300">Proposer un lieu</a>
-    </div>
-
+      </div>
     <h2 class="text-3xl font-bold mt-8 mb-4">Quelques lieux</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white text-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-purple-600 hover:bg-purple-100">
-        <h3 class="text-xl font-bold text-purple-800">Île de Gorée</h3>
+
+      <div class="bg-white text-gray-800 rounded-xl p-4 hover:bg-purple-100">
+        <img src="data:image/jpeg;base64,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" alt="Île de Gorée" class="w-full h-40 object-cover rounded">
+        <h3 class="text-xl font-bold text-purple-800 mt-2">Île de Gorée</h3>
         <p>Une île historique près de Dakar.</p>
       </div>
-      <div class="bg-white text-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-purple-600 hover:bg-purple-100">
-        <h3 class="text-xl font-bold text-purple-800">Lac Rose</h3>
+
+      <div class="bg-white text-gray-800 rounded-xl p-4 hover:bg-purple-100">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5bzSGrkCkqNtSc2ux3LUTO-K6TVemArDbGrnTaKA82olyyQoGKNVjR3Va0oDgcN5LgQDI37q87GvGxmtJtFjQGx74vDzk28SAFhsY-_LMSHCw_RYa3v07QOASIONPeSG9FkAs=s1360-w1360-h1020-rw" alt="Lac Rose" class="w-full h-40 object-cover rounded">
+        <h3 class="text-xl font-bold text-purple-800 mt-2">Lac Rose</h3>
         <p>Un lac connu pour sa couleur rose.</p>
       </div>
-      <div class="bg-white text-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-purple-600 hover:bg-purple-100">
-        <h3 class="text-xl font-bold text-purple-800">Monument de la Renaissance</h3>
+
+      <div class="bg-white text-gray-800 rounded-xl p-4 hover:bg-purple-100">
+        <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wh9rDi7eTR1Za5HqO0Nb1fniDCPsmEleFA8JAYEZ5xobZ5znGDyy08dHQVw5YoMANcleLZtCH3ui6QbGFkmcdmJANjTYJjm8wULn_h8P7nJFI123clfa_oHbZVNR9OABpiOzAiMCQ=w326-h312-n-k-no" alt="Monument de la Renaissance" class="w-full h-40 object-cover rounded">
+        <h3 class="text-xl font-bold text-purple-800 mt-2">Monument de la Renaissance</h3>
         <p>Une grande statue avec vue sur la ville.</p>
       </div>
-    </div>
 
+    </div>
+   
   </main>
-<footer class="bg-purple-900 text-center p-4 mt-8">
-     <p>Adresse ouakam</p>
-     <p>Tél +221 784829560</p> 
-  <p>© 2026 Dakar Découverte</p>
+
+  <footer class="bg-purple-900 text-center p-4 mt-8">
+    <p>© 2026 Dakar Découverte</p>
   </footer>
+
 </body>
 </html>
