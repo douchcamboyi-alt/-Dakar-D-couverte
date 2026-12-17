@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un lieu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen text-white">
+
+  <img src="https://www.luxairtours.lu/sites/default/files/styles/paragraph_2_column/public/content/202111/DSS%20picture%2002_2.jpg?h=2d44e782&itok=-JjA78oS" alt="" class="fixed inset-0 w-full h-full object-cover -z-10">
+  <div class="fixed inset-0 bg-black/40 -z-10"></div>
+
+  <header class="bg-purple-900 p-4 flex justify-between">
+    <h1 class="text-2xl font-bold">Dakar Découverte</h1>
+    <div class="flex gap-4">
+      <a href="index.html" class="hover:text-yellow-300 focus:text-yellow-300">Accueil</a>
+      <a href="liste.html" class="hover:text-yellow-300 focus:text-yellow-300">Lieux</a>
+      <a href="proposer.html" class="hover:text-yellow-300 focus:text-yellow-300">Proposer un lieu</a>
+    </div>
+  </header>
+
+  <main class="p-6 max-w-xl mx-auto">
+    <h2 class="text-4xl font-bold text-center mb-6">Proposer un lieu</h2>
+
+    <form class="bg-white text-gray-800 rounded-xl p-6 flex flex-col gap-4">
+
+      <div>
+        <label for="nom" class="font-bold">Nom du lieu</label>
+        <input type="text" id="nom" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none">
+      </div>
+
+      <div>
+        <label for="categorie" class="font-bold">Catégorie</label>
+        <select id="categorie" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none">
+          <option>Culture</option>
+          <option>Loisirs</option>
+          <option>Site naturel</option>
+          <option>Restauration</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="adresse" class="font-bold">Adresse ou zone</label>
+        <input type="text" id="adresse" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none">
+      </div>
+
+      <div>
+        <label for="description" class="font-bold">Description</label>
+        <textarea id="description" rows="4" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none"></textarea>
+      </div>
+
+      <div>
+        <label for="image" class="font-bold">Adresse de l'image (facultatif)</label>
+        <input type="text" id="image" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none">
+      </div>
+
+      <div>
+        <label for="horaires" class="font-bold">Horaires</label>
+        <input type="text" id="horaires" class="w-full border border-gray-300 rounded p-2 focus:border-purple-600 focus:outline-none">
+      </div>
+
+      <button type="submit" class="bg-purple-600 text-white px-4 py-2 rounded-full hover:bg-purple-800 focus:bg-purple-800">Envoyer la proposition</button>
+
+    </form>
+  </main>
+
+  <footer class="bg-purple-900 text-center p-4 mt-8">
+    <p>© 2026 Dakar Découverte</p>
+  </footer>
+
+</body>
+</html>v
